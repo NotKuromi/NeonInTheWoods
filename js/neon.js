@@ -12,7 +12,7 @@
     // ========================================================================
     const CONFIG = {
         TARGET_SELECTORS: [
-            '._2gSXCB6PbOlMxslr8hm6dm',
+            '._4jbG0oe2QO4-',
             '[class*="libraryhome_Container"]',
             '[class*="library_LibraryHome"]',
             '[class*="library_Main"]',
