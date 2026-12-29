@@ -298,6 +298,7 @@ body {
 }
 
 .P5l1h4VfEfg- {
+	border-radius: 6px;
 	background: mediumpurple;
 }
 
@@ -845,4 +846,86 @@ button.DialogButton:hover, button.DialogButton.gpfocus {
 
 .TaOKhWqdlgI- .x-Ym5f3qKQk-, .TaOKhWqdlgI- .Dv1NTiV-PIs- {
 	color: greenyellow;
+}
+
+.C79iS1G1jTU- {
+	border-radius: 6px;
+	background: radial-gradient(50% 80% at 100% 0%, #8751b87a 0%, #40314000 100%), radial-gradient(30% 80% at 0% 0%, #e81aff61 0%, #3e314000 100%), linear-gradient(#892f8666, #672f8966), var(--completed-gradient-underlay, transparent);
+}
+
+.Ie1L2mhLL20->* {
+    font-family: 'Russo';
+)
+
+.by6sP8w1A-k- {
+    font-family: 'Russo';
+    --text-color: magenta;
+}
+
+.lDp-l-8FD9A- ._8ULQdRr0jAM- {
+	color: greenyellow;
+    opacity: 0;
+    filter: drop-shadow(0 0 3px yellowgreen);
+}
+
+.V3UcU547o9g- {
+	stroke: greenyellow;
+}
+
+._6ILG6QpXy3c- {
+	border-radius: 6px;
+	background: mediumpurple;
+}
+
+.yXwEBVt-iw4- {
+    --text-color: greenyellow !important;
+    font-family: 'Russo' !important;
+}
+
+:where(.pXN5O3YW9VE-).wADIJe9yvFU- {
+	font-family: 'Russo';
+    border-radius: 6px;
+    background: darkmagenta;
+}
+
+.h9k0m4mdzeY- {
+	font-family: 'Russo';
+}
+
+.VjNCePsQmsc- .KDP8ul6OEiY- {
+	background-color: mediumpurple;
+	color: greenyellow;
+}
+
+:where(.pXN5O3YW9VE-)._3iK9RtloeNU-:focus-visible, :where(.pXN5O3YW9VE-)._3iK9RtloeNU-:focus-within {
+	background-color: magenta;
+}
+
+:where(.pXN5O3YW9VE-).yMOo9ZLp2rI-:hover {
+    background-color: darkmagenta;
+}
+
+.XWjEvL39Yi4- {
+	background: greenyellow;
+}
+
+.XWjEvL39Yi4-:before {
+	background: magenta;
+}
+
+.h9k0m4mdzeY- {
+    --text-color: greenyellow !important;
+}
+
+.yXwEBVt-iw4- {
+	--text-color: greenyellow !important;
+}
+
+.YdwpRPPithE- {
+	color: whitesmoke;
+}
+
+.khl85WpotP8- {
+    --text-color: magenta !important;
+    font-family: 'Russo';
 }

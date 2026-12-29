@@ -1906,6 +1906,34 @@ div[class*="PartnerEventLargeImage_TextColumn"] {
 	background: greenyellow;
 }
 
+/* =====================
+   ТЕСТ НОВЫХ ДОСТИЖЕНИЙ
+   ===================== */
+   
+/* Находим контейнер достижения по span с тяжелым начертанием */
+div:has(> span[style*="--text-weight"]) {
+    box-shadow: 0px 0px 2px 1px greenyellow, 0px 0px 16px 1px rgb(78 255 165 / 40%);
+    border-radius: 6px;
+    --border-color: mediumpurple !important;
+    background: rebeccapurple !important;
+    transition: all 0.2s ease !important;
+}
+
+/* Стилизация самого текста "+44" */
+span[style*="--text-weight"] {
+    color: greenyellow !important;
+    font-family: 'Russo', sans-serif !important;
+    text-shadow: 0 0 4px rgba(173, 255, 47, 0.4) !important;
+    font-weight: 100 !important;
+}
+
+/* Ховер-эффект */
+div:has(> span[style*="--text-weight"]):hover {
+    --border-color: greenyellow !important;
+    box-shadow: 0 0 10px rgba(173, 255, 47, 0.5) !important;
+    transform: scale(1.05) !important; 
+}
+
 /* ====================================================
    ЧИНИМ БАГ С КРИВЫМ ОТОБРАЖЕНИЕМ КАРТОЧЕК ПОД ЗНАЧКОМ
    ==================================================== */
@@ -2019,6 +2047,7 @@ div[class*="PartnerEventLargeImage_TextColumn"] {
 }
 
 .oDEFTUumdv8- {
+	--text-color: greenyellow !important;
 	font-family: 'Russo' !important;
 }
 
@@ -2028,4 +2057,20 @@ div[class*="PartnerEventLargeImage_TextColumn"] {
 
 .MT95s3XfSEU- {
 	background-color: #00000040;
+}
+
+.LGdQvqwvKH0- .IkiqcWl992Y- {
+    position: relative;
+    inset: auto;
+    width: 100%;
+    height: auto;
+}
+
+.hzuF9M5ShnE- .QJZOf4RurCM-, .hzuF9M5ShnE- svg {
+	stroke: greenyellow;
+}
+
+.q4Z2slQyh-4- {
+	border-radius: 6px;
+    background: radial-gradient(50% 80% at 100% 0, #a351b87a 0%, #3e314000 100%), radial-gradient(30% 80% at 0 0, #fd1aff61 0%, #40314000 100%), #882f8966;
 }
