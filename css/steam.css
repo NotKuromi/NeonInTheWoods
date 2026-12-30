@@ -229,7 +229,8 @@
 
 ._2UyOBeiSdBayaFdRa39N2O {
     color: greenyellow;
-	margin-top: -12px;
+	margin-top: -10px;
+	font-size: 13px;
 }
 
 ._7AlhCx3XGzBeIrQaCneUD ._19axKcqYRuaJ8vdYKYmtTQ {
@@ -488,11 +489,11 @@ body.QsvsRVwbsApgKt1MhM0fz {
 
 ._25lBLzuVeYAUG279up4xP8 {
 	color: ivory;
-	margin-bottom: 6px;
+	margin-bottom: 10px;
 }
 ._25lBLzuVeYAUG279up4xP8._2cO0HdvLEGAdhosLekWsmo {
 	color: plum;
-	margin-bottom: 6px;
+	margin-bottom: 10px;
 }
 
 ._1UBpAXP408Ez_L_mXhW5Q9._2-O4ZG0KrnSrzISHBKctFQ:hover, ._1UBpAXP408Ez_L_mXhW5Q9._2-O4ZG0KrnSrzISHBKctFQ._3cMVyOc-9F9Jvp3uKF7_xj, ._1UBpAXP408Ez_L_mXhW5Q9._2-O4ZG0KrnSrzISHBKctFQ :hover, ._1UBpAXP408Ez_L_mXhW5Q9 ._2-O4ZG0KrnSrzISHBKctFQ:hover, ._1UBpAXP408Ez_L_mXhW5Q9 ._2-O4ZG0KrnSrzISHBKctFQ._3cMVyOc-9F9Jvp3uKF7_xj, ._1UBpAXP408Ez_L_mXhW5Q9 ._2-O4ZG0KrnSrzISHBKctFQ :hover {
@@ -711,6 +712,7 @@ div.NarrowRightPanel ._3-V8vjmrwuJM6Ws3tsjFJj {
 .DesktopUI .Oo5JPcEk_erKEYAzYp2nY.gkgG-dWgjpwS_aqlcMNTM {
 	background: mediumpurple;
 	color: greenyellow;
+	border-radius: 6px;
 }
 
 .DesktopUI .Oo5JPcEk_erKEYAzYp2nY {
@@ -742,6 +744,7 @@ div.NarrowRightPanel ._3-V8vjmrwuJM6Ws3tsjFJj {
 .DesktopUI .Oo5JPcEk_erKEYAzYp2nY:hover {
     color: greenyellow;
     background: mediumpurple;
+	border-radius: 6px;
 }
 
 button.DialogButton.Primary {
@@ -779,7 +782,7 @@ textarea {
 .ip-YZhijAMZcuRoXBGiye ._1sCy-pm412Smb0wJx0W-4,
 .ip-YZhijAMZcuRoXBGiye ._1sCy-pm412Smb0wJx0W-4[style] {
     font-size: 16px !important;
-    color: purple !important;
+    color: greenyellow !important;
     font-weight: 100 !important;
 }
 
@@ -1899,7 +1902,7 @@ div[class*="PartnerEventLargeImage_TextColumn"] {
 }
 
 ._20oF9tLSfptitLraDOp6X6[data-selected=true] {
-	background: mediumpurple;
+	background: darkmagenta;
 }
 
 .wCPKWvwCOuo-4mHzhEcBW {
@@ -1919,8 +1922,10 @@ div:has(> span[style*="--text-weight"]) {
     transition: all 0.2s ease !important;
 }
 
-/* Стилизация самого текста "+44" */
+/* Стилизация самого текста */
 span[style*="--text-weight"] {
+	padding-left: 2px;
+    padding-right: 3px;
     color: greenyellow !important;
     font-family: 'Russo', sans-serif !important;
     text-shadow: 0 0 4px rgba(173, 255, 47, 0.4) !important;
@@ -1993,10 +1998,11 @@ div:has(> span[style*="--text-weight"]):hover {
 .bSKGlAJG2UVWTsntEJY2v.SteamButton::before {
     content: "" !important;
     display: inline-block !important;
-    width: 18px !important;
-    height: 18px !important;
+    width: 20px !important;
+    height: 20px !important;
     background: url(../imgs/skull.svg) center center / contain no-repeat !important;
-	margin-left: -8px !important;
+	margin-left: -10px !important;
+	margin-top: -1px !important;
 }
 
 /* 5. Вставляем новый текст через ::after */
@@ -2006,6 +2012,8 @@ div:has(> span[style*="--text-weight"]):hover {
     font-size: 14px !important; /* Возвращаем размер шрифта */
     color: greenyellow !important; /* Зеленый */
     white-space: nowrap !important;
+	margin-left: 1px !important;
+	margin-top: -1px !important;
 }
 
 /* Эффект при наведении на кнопку Steam */
@@ -2073,4 +2081,64 @@ div:has(> span[style*="--text-weight"]):hover {
 .q4Z2slQyh-4- {
 	border-radius: 6px;
     background: radial-gradient(50% 80% at 100% 0, #a351b87a 0%, #3e314000 100%), radial-gradient(30% 80% at 0 0, #fd1aff61 0%, #40314000 100%), #882f8966;
+}
+
+.DCmcOlBUfIY- {
+	stroke: greenyellow;
+}
+
+.el0rQTeK5JM- {
+	padding-top: unset;
+}
+
+._1ogKYNGwSuc-[data-focused=true] {
+	background: rebeccapurple;
+	color: greenyellow;
+}
+
+._1ogKYNGwSuc-[data-selected=true] {
+	background: darkmagenta;
+}
+
+._2LafJkHQyBk-:hover {
+	color: greenyellow;
+}
+
+.BpJ261oKuoo-, .I5odaKKuZ2g- {
+	font-family: 'Russo' !important;
+}
+
+.rSf9Bk02W2U- .iOKN2zGTVXQ- {
+	background-color: mediumpurple !important;
+	color: greenyellow !important;
+}
+
+.lZEi3h4e520- {
+	left: 3px;
+}
+
+.XvHzuKj2nq8- {
+    background: linear-gradient(#680e85 0%, #6c316a57 100%);
+    border-radius: 6px;
+}
+
+.nuOFpx43hCU- {
+	border: 1px solid greenyellow;
+    border-radius: 6px;
+}
+
+.Ehgs1xAPJUY- {
+	background: rebeccapurple;
+}
+
+.Ehgs1xAPJUY-:before {
+	background: greenyellow;
+}
+
+.vNNhEahPBA0-[aria-orientation=horizontal] {
+	display: none;
+}
+
+.FG2fskqwjdY- {
+	border-bottom: 2px dashed purple;
 }
